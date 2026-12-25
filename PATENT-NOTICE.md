@@ -13,7 +13,6 @@ exist or be pending:
 
 | Patent ID | Title | Status |
 |---|---|---|
-| AOS-PATENT-000 | AI-Assisted Conversational Patent Generation | Pending |
 | AOS-PATENT-009 | Constitutional Governance for AI Systems | Pending |
 | AOS-PATENT-012 | Human Veto and Emergency Kill Switch | Pending |
 
